@@ -152,6 +152,26 @@ python -m airline_assistant.app
 
 Type any natural language question to query your indexed documents.
 
+## Solver Ticket (ticket analysis assistant)
+
+Paste a ticket and get a structured triage with citations from your docs, notes,
+and past tickets. It also ingests ```mermaid / ```sql blocks intact and can
+explain them (`/explain`). See [`solver-ticket/README.md`](solver-ticket/README.md).
+
+```bash
+python3 -m solver-ticket.ingest solver-ticket/docs   # index docs
+python3 -m solver-ticket.app                          # chat
+```
+
+| Command | Description |
+|---------|-------------|
+| `/ticket` | Paste a ticket (end with `/send`) → analysis |
+| `/remember <fact>` | Teach it a fact — nothing saved until you confirm |
+| `/explain` | Paste a mermaid/SQL block → explanation |
+| `/ingest <path>` | Index documentation |
+| `/notes`, `/tickets`, `/feedback` | Inspect / grade stored analyses |
+| `/sources` | Toggle evidence + trace display |
+
 ## Configuration
 
 All settings are managed via `.env`:
