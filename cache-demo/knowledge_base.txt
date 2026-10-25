@@ -1,0 +1,89 @@
+You are given the Northwind Analytics Employee Handbook (v4.2, effective January 2025).
+
+CHAPTER 1 — COMPANY OVERVIEW
+Northwind Analytics is a data consultancy founded in 2016 with offices in Amsterdam,
+Lisbon, and Singapore. The company employs 240 people and organizes its work in small
+delivery pods of four to six people. Each pod owns one or two client accounts end to
+end: scoping, data engineering, analytics, and reporting. Fiscal year runs from July 1
+to June 30. All employees are expected to read this handbook during their first week
+and confirm understanding in the HR portal.
+
+CHAPTER 2 — WORKING HOURS
+Core collaboration hours are 10:00 to 16:00 in your office's local time zone. Outside
+of core hours you are free to structure your day as you like, provided your commitments
+to your pod and to clients are met. Overtime must be pre-approved by a pod lead and is
+compensated with time off rather than cash, except for billable client crunch periods,
+which are paid at 1.5x after written approval from the account director.
+
+CHAPTER 3 — REMOTE WORK POLICY
+Employees are allowed two remote work days per week by default. Senior staff with more
+than two years of tenure may apply for three remote days per week. Remote days must be
+declared in the scheduling tool by 18:00 on the preceding business day. Approval is
+automatic for the default two days; anything beyond that requires a short form signed
+by the pod lead, who reviews workload balance, client meeting schedules, and whether
+other pod members are already remote on the same day. Fully remote arrangements are
+possible only through a separate contract addendum approved by HR and the department
+head. Working from another country for more than four consecutive weeks requires a
+tax-clearance check before it can be approved.
+
+CHAPTER 4 — TIME OFF
+Every employee receives 25 paid vacation days per year plus public holidays of their
+office country. Unused days expire at the end of the fiscal year, with a carry-over
+cap of five days that must be used by September 30. Vacation of five or more
+consecutive days requires approval two weeks in advance so the pod can plan coverage.
+Sick leave is unlimited with a doctor's note after three consecutive days. Parental
+leave is 16 weeks fully paid for the primary caregiver and six weeks for the secondary
+caregiver, applicable to birth and adoption.
+
+CHAPTER 5 — EXPENSES AND TRAVEL
+Meals during client visits are reimbursable up to 45 euros per day with receipts.
+Hotel bookings must use the corporate travel portal; economy class flights are the
+standard for any hop under six hours, and premium economy is allowed for longer
+flights with department head approval. Client entertainment must list the attending
+client employees in the expense note for compliance review. Personal upgrades,
+minibar charges, and in-room entertainment are never reimbursable.
+
+CHAPTER 6 — EQUIPMENT AND SECURITY
+The company provides a laptop, which must full-disk encrypted and enrolled in device
+management within the first week. A yearly equipment budget of 600 euros covers
+monitors, chairs, and peripherals; equipment bought with the budget stays with the
+company for 24 months. Customer data must never be stored on local drives — all
+analysis happens in the managed cloud workspace. Phishing simulations run quarterly;
+two failed simulations trigger a mandatory one-hour security refresher. Passwords
+live in the company password manager, and multi-factor authentication is required on
+every corporate account.
+
+CHAPTER 7 — PERFORMANCE AND GROWTH
+Performance reviews happen twice a year, in July and January, combining a self
+review, a pod lead review, and a peer feedback round. Each review scores delivery
+quality, collaboration, and client impact on a four-point scale. Individual
+development budgets of 1,200 euros per year cover courses, conferences, and
+certifications, and must be requested at least three weeks before the purchase.
+Internal mobility is encouraged: open roles are posted internally for ten working
+days before any external search begins.
+
+CHAPTER 8 — COMMUNICATION NORMS
+Decisions are written down in the decision log, not left in chat threads. Status
+updates belong in the pod's weekly digest, and meetings must end five minutes early
+so people can move between contexts. Client-facing Slack channels mirror into the
+account workspace so any teammate can catch up after leave. Anything urgent enough
+to interrupt someone is urgent enough to be summarized in writing right after.
+
+CHAPTER 9 — CLIENT CONFIDENTIALITY AND DATA RETENTION
+Client confidentiality survives the end of any engagement. Derived datasets,
+dashboards, and notebooks are retained for seven years in the managed workspace,
+after which they are archived for one year and then deleted automatically. Requests
+to delete client data earlier must go through the account director and the privacy
+officer, who log the request in the compliance register. Sharing client exports
+through personal cloud drives, personal email, or unmanaged messaging apps is
+strictly prohibited and counts as a critical policy violation. Published case
+studies require written client approval, including any chart that could reveal
+revenue figures, headcount, or churn rates.
+
+CHAPTER 10 — OFFICE PRACTICES
+Amsterdam and Lisbon offices operate on a hot-desking basis; book a desk in the
+facilities app the evening before. Singapore provides assigned desks because of its
+lab and demo-equipment setup. Meeting rooms are for four people or more — smaller
+conversations should happen at the kitchen tables or in a call booth. All offices
+close at 20:00 local time, and badge access outside core hours requires a manager
+approval that is valid for a maximum of two weeks.
