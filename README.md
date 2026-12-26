@@ -124,6 +124,31 @@ Application will be available at http://127.0.0.1:7860 after running the command
 python -m multi-model.app
 ```
 
+## Prompt Caching Demo (evidence)
+
+Proves that **OpenAI automatic prompt caching** works. Two runs of the same ~1.2k-token prompt:
+
+| Scenario | `use_cache` | Prefix | Evidence |
+|----------|-------------|--------|----------|
+| 1st call | `True` | static | `cached_tokens = 0` (cache miss — primes the cache) |
+| 2nd call | `True` | static | `cached_tokens > 0` → **cache hit**, faster & cheaper input |
+| 1st call | `False` | unique nonce prepended | `cached_tokens = 0` |
+| 2nd call | `False` | unique nonce prepended | `cached_tokens = 0` — **never cached** |
+
+```bash
+python -m cache-demo.app              # full A/B evidence
+python -m cache-demo.app --cached     # only the use_cache=True scenario
+python -m cache-demo.app --uncached   # only the use_cache=False scenario
+```
+
+OpenAI caches prompt prefixes (≥ 1024 tokens) automatically — there is no API parameter
+to turn it off, so `use_cache=False` is simulated by prepending a unique nonce that
+breaks prefix matching. Evidence comes straight from the response:
+`response.usage.prompt_tokens_details.cached_tokens`. Exit code 0 = theory confirmed.
+
+The knowledge base text lives in [`cache-demo/knowledge_base.txt`](cache-demo/knowledge_base.txt) —
+edit it to test a different corpus (keep it ≥ 1024 tokens).
+
 ## Language Buddy
 
 This app uses **few-shot prompting** to guide the LLM to act as a language tutor for Bahasa Indonesia. The tutor will correct your grammar mistakes and provide alternative ways of saying things with explanations and follow-up questions. Instead of just describing the task, it provides several input/output examples directly in the prompt. This helps the model understand the desired format and style more effectively.
